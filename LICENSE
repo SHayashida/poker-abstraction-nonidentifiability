@@ -1,0 +1,38 @@
+This repository is dual-licensed.
+
+1. Software code
+
+All source code, scripts, and executable examples in this repository are
+licensed under the MIT License. See LICENSES/MIT.txt.
+
+This includes, unless otherwise noted:
+
+- src/
+- scripts/
+- experiments/
+- Python source files and shell/script snippets intended for execution
+
+2. Paper, documentation, and reproducibility artifacts
+
+The paper, documentation, figures, tables, result metadata, and
+reproducibility packet text are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0). See
+LICENSES/CC-BY-4.0.txt.
+
+This includes, unless otherwise noted:
+
+- README.md
+- docs/
+- papers/
+- artifacts/
+- evidence/
+- results/
+
+3. Third-party citations and references
+
+Bibliographic references and cited third-party works remain under their
+respective rights holders' terms.
+
+4. No warranty
+
+The materials are provided as-is, without warranty.
